@@ -1,6 +1,7 @@
-#include <stdio.h>
+include <stdio.h>
 
 int main() {    
-    printf("Hello,I am starting to learn the C language");    
+    char name[] = "Lukas";
+    printf("Hello %s,today you are starting to learn the C language",name);    
     return 0;
 }
